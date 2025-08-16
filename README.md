@@ -1,6 +1,7 @@
 ---
 
 # MCP Server ODBC via SQLAlchemy
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/OpenLinkSoftware/mcp-sqlalchemy-server)](https://archestra.ai/mcp-catalog/openlinksoftware__mcp-sqlalchemy-server)
 
 A lightweight MCP (Model Context Protocol) server for ODBC built with **FastAPI**, **pyodbc**, and **SQLAlchemy**. This server is compatible with Virtuoso DBMS and other DBMS backends that implement a SQLAlchemy provider.
 
